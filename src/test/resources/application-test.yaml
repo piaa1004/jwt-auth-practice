@@ -1,0 +1,9 @@
+# 테스트에서만 쓰는 값. 실제 서버의 비밀키는 JWT_SECRET 환경 변수로 넣는다.
+jwt:
+  secret: test-only-secret-key-at-least-32-bytes-long
+  expiration-time: 60000
+
+app:
+  admin:
+    username: admin
+    password: admin-test-pw
